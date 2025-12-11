@@ -2,7 +2,7 @@ package org.example;
 
 import java.security.SecureRandom;
 
-public class PasswordGenerator {
+public final class PasswordGenerator {
 
     private static final String CHAR_LOWER = "abcdefghijklmnopqrstuvwxyz";
     private static final String CHAR_UPPER = CHAR_LOWER.toUpperCase();
@@ -23,12 +23,5 @@ public class PasswordGenerator {
             password.append(PASSWORD_ALLOW_BASE.charAt(randomCharIndex));
         }
         return password.toString();
-    }
-
-    public static void main(String[] args) {
-        // Приклад використання генератора паролів
-        int passwordLength = 12;
-        String generatedPassword = generatePassword(passwordLength);
-        System.out.println("Згенерований пароль: " + generatedPassword);
     }
 }
